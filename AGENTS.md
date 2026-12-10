@@ -40,7 +40,10 @@ As the project develops, add a root `skills/` directory with project-specific `S
 explain the extension's public APIs and common development workflows in clear, actionable language
 for AI coding agents. Create or update a skill when a feature introduces non-obvious usage,
 conventions, or setup steps that an agent would need in another project. Keep skills specific to
-this extension, accurate to the current source, and written in English. This directory is optional;
+this extension, accurate to the current source, and written in English. Outside a migration skill,
+never mention deprecated or removed functions, overloads, options or aliases, not even to say they are
+deprecated: document only the current API, and put changes between versions only in a migration
+skill. This directory is optional;
 the skill validation workflow skips its checks until at least one `skills/<name>/SKILL.md` exists.
 
 Validate the skill files before release with:
