@@ -26,6 +26,8 @@ tool, not part of the published library API.
 
 Install its dependencies with `npm run playground:install`, then start it with
 `npm run playground:dev`. For a production-style build and preview, use `npm run playground:preview`.
+The Pixi'VN Vite plugin exposes `window.pixiVN` while the playground dev server is running.
+Use it to inspect game state and drive narration in browser integration tests.
 When a change depends on real browser behavior, add or update a focused playground example and
 inspect the result in the browser. Chrome DevTools MCP can be used to inspect and interact with the
 running Playground when that MCP server is available in the agent environment: start the dev server,
